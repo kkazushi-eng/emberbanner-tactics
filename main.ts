@@ -1,3 +1,12 @@
+// Emberbanner — Ashes of the Ninth Ford: an isometric turn-based tactics campaign.
+// Five heroes hold a river ford across three chapters: initiative turns, terrain,
+// abilities, enemy AI and a boss. The entry program below hands the static game in:
+// it copies game/ and screenshots/ to the output directory and writes dossier.json,
+// the summary the judge reads, using the vendored make.fun library. The game itself
+// is plain static files (game/index.html plus ES modules under game/src/), drawn
+// entirely in canvas paths with synthesized WebAudio sound, and makes no network
+// request, so it plays offline in a desktop browser.
+//
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
